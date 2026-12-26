@@ -82,6 +82,7 @@
 | [azlll/xhs-notes-skill](https://github.com/azlll/xhs-notes-skill) | 看图理解、选题、标题正文、标签、评论钩子和风险检查 | MIT |
 | [zhangchitc/analyze-xiaohongshu](https://github.com/zhangchitc/analyze-xiaohongshu) | 分析小红书账号、笔记和封面，生成多维方法论报告与交互式面板 | 未声明 |
 | [atian-create/xhs-profile-breakdown-skill](https://github.com/atian-create/xhs-profile-breakdown-skill) | 小红书 / RedNote 创作者主页拆解和清晰度检查 | MIT |
+| [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) | 小红书对标账号研究、低粉爆款笔记筛选与评论需求分析。实时读取需本机红研专业版扩展和助手，不代发或互动 | MIT（助手与 Skill） |
 | [864536370dhy-png/xhs-account-diagnosis-skill](https://github.com/864536370dhy-png/xhs-account-diagnosis-skill) | 小红书账号流量与涨粉诊断 Skill | MIT |
 | [PENGLEI8686/xhs-reader-view](https://github.com/PENGLEI8686/xhs-reader-view) | 小红书 / RedNote 笔记读者视角审稿 Skill | MIT |
 
